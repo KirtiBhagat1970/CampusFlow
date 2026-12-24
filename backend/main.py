@@ -55,5 +55,10 @@ def health():
 for module in (auth, common, student, teacher, admin):
     app.include_router(module.router)
 
+from fastapi.responses import RedirectResponse
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon():
+    return RedirectResponse("/img/logo.svg")
 # The website itself (HTML/CSS/JS) is served from /frontend
 app.mount("/", StaticFiles(directory=str(config.FRONTEND_DIR), html=True), name="frontend")
