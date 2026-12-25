@@ -1,69 +1,303 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CampusFlow – Plan Smart. Learn Better. Achieve More.</title>
-<meta name="description" content="CampusFlow keeps students, teachers and admins on one page: assignments, attendance, exams, rewards and rankings.">
-<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>CampusFlow – Plan Smart. Learn Better. Achieve More.</title>
+
+    <meta name="description" content="CampusFlow keeps students, teachers and admins on one page: assignments, attendance, exams, rewards and rankings.">
+
+    <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body class="lp">
-<header class="lp-nav">
-  <a class="brand" href="/index.html" style="padding:0"><img src="/img/logo.svg" alt="">CampusFlow</a>
-  <nav class="links"><a href="#roles" class="hide-s">For everyone</a><a href="#how" class="hide-s">How it works</a><a class="btn sm" href="/login.html">Log in</a></nav>
-</header>
 
-<section class="lp-hero">
-  <h1><span>Plan Smart.</span><span>Learn Better.</span><span>Achieve More.</span></h1>
-  <p class="lead">One place where teachers post the work, students see exactly what is due, and every on-time submission earns something back.</p>
-  <div class="row">
-    <a class="btn sun" href="/login.html?role=student">Student login</a>
-    <a class="btn ghost" href="/login.html?role=teacher">Teacher login</a>
-    <a class="btn ghost" href="/login.html?role=admin">Admin login</a>
-  </div>
-  <div class="flowline" aria-label="From planning to achievement">
-    <svg viewBox="0 0 1100 300" preserveAspectRatio="none" aria-hidden="true">
-      <defs><linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#12B8A6"/><stop offset=".6" stop-color="#7FD6CC"/><stop offset="1" stop-color="#F5A524"/></linearGradient></defs>
-      <path class="route" d="M30 250 C 200 250, 260 190, 400 190 S 600 90, 760 100 S 960 80, 1070 40"/>
-      <circle cx="210" cy="232" r="9" fill="#12B8A6"/><circle cx="640" cy="122" r="9" fill="#7FD6CC"/><circle cx="1070" cy="40" r="11" fill="#F5A524"/>
-    </svg>
-    <div class="stop" style="left:19%;top:70%"><b>Plan</b><small>SQL Joins Worksheet is due in 20 hours. It sits at the top of your priorities.</small></div>
-    <div class="stop" style="left:58%;top:36%"><b>Learn</b><small>Attendance 92%, three submissions in, feedback from your teacher on the last one.</small></div>
-    <div class="stop" style="left:90%;top:4%;transform:translate(-80%,-4%)"><b>Achieve</b><small>+15 points and the Early Bird badge for handing in a day ahead.</small></div>
-  </div>
-</section>
+    <!-- Header section -->
+    <header class="lp-nav">
 
-<section class="lp-sec" id="roles">
-  <h2>Each role sees only what it needs</h2>
-  <div class="lp-roles">
-    <div class="picker" role="tablist">
-      <button class="on" data-r="student" role="tab">Students</button><button data-r="teacher" role="tab">Teachers</button><button data-r="admin" role="tab">Admins</button>
-    </div>
-    <div class="detail" id="detail" aria-live="polite"></div>
-  </div>
-</section>
+        <a class="brand" href="/index.html" style="padding:0">
+            <img src="/img/logo.svg" alt="">
+            CampusFlow
+        </a>
 
-<section class="lp-sec" id="how">
-  <h2>From posted work to a reward, with nobody typing it twice</h2>
-  <div class="steps">
-    <div><b>Teacher posts</b><span>An assignment, deadline or exam is added once for the whole semester.</span></div>
-    <div><b>Students see it</b><span>It lands on every dashboard, ranked by urgency, with reminders before it is due.</span></div>
-    <div><b>Work is handed in</b><span>Files and answers are kept in a submission history, status updates itself.</span></div>
-    <div><b>Effort is rewarded</b><span>On-time work earns points and badges. Rankings open after results are declared.</span></div>
-  </div>
-  <div class="reward-strip"><div><span>🚀</span><b>First Step</b></div><div><span>🐦</span><b>Early Bird</b></div><div><span>🎯</span><b>Hat-trick</b></div><div><span>🎓</span><b>Distinction</b></div><div><span>🏆</span><b>Subject Topper</b></div></div>
-</section>
+        <nav class="links">
+            <a href="#roles" class="hide-s">For everyone</a>
+            <a href="#how" class="hide-s">How it works</a>
+            <a class="btn sm" href="/login.html">Log in</a>
+        </nav>
 
-<footer class="lp-foot"><span>© CampusFlow. Plan Smart. Learn Better. Achieve More.</span><span><a href="/login.html?role=student">Student</a> · <a href="/login.html?role=teacher">Teacher</a> · <a href="/login.html?role=admin">Admin</a></span></footer>
-<script>
-const roles={
- student:{t:"Your whole semester in one list",l:["Assignments, deadlines and exam timetable appear on their own","Priorities sorted by how soon work is due","Submit text or files, and keep every attempt in your history","Attendance per subject with a warning below 75%","Points, badges and subject leaderboards once results are out"],a:"/login.html?role=student"},
- teacher:{t:"Post once, track everyone",l:["Create assignments and set or change deadlines","See who has submitted, who is late and who has not started","Grade with marks and feedback, close an assignment when done","Take attendance in a few taps","Publish exam timetables, enter marks and declare results"],a:"/login.html?role=teacher"},
- admin:{t:"The full picture of the campus",l:["Create and manage student and teacher accounts","Set up subjects and assign teachers","Monitor assignments, submissions and attendance everywhere","Academic performance by subject and by student","An activity log of everything that happens"],a:"/login.html?role=admin"}};
-const d=document.getElementById("detail");
-function show(r){const x=roles[r];d.innerHTML="<h3 style='font-size:26px'>"+x.t+"</h3><ul>"+x.l.map(i=>"<li>"+i+"</li>").join("")+"</ul><a class='btn sun' href='"+x.a+"'>Open the "+r+" login</a>";
- document.querySelectorAll(".picker button").forEach(b=>b.classList.toggle("on",b.dataset.r===r));}
-document.querySelectorAll(".picker button").forEach(b=>b.onclick=()=>show(b.dataset.r));show("student");
-</script>
-</body></html>
+    </header>
+
+
+    <!-- Main hero section -->
+    <section class="lp-hero">
+        <h1>
+            <span>Plan Smart.</span>
+            <span>Learn Better.</span>
+            <span>Achieve More.</span>
+        </h1>
+        <p class="lead">
+            One place where teachers post the work, students see exactly what is due,
+            and every on-time submission earns something back.
+        </p>
+        <div class="row">
+            <a class="btn sun" href="/login.html?role=student">Student login</a>
+            <a class="btn ghost" href="/login.html?role=teacher">Teacher login</a>
+            <a class="btn ghost" href="/login.html?role=admin">Admin login</a>
+        </div>
+
+      <!-- Flow line illustration -->
+        <div class="flowline" aria-label="From planning to achievement">
+
+            <svg viewBox="0 0 1100 300" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="fl" x1="0" x2="1">
+                        <stop offset="0" stop-color="#12B8A6"/>
+                        <stop offset=".6" stop-color="#7FD6CC"/>
+                        <stop offset="1" stop-color="#F5A524"/>
+                    </linearGradient>
+                </defs>
+
+                <path class="route" d="M30 250 C 200 250, 260 190, 400 190 S 600 90, 760 100 S 960 80, 1070 40"/>
+
+                <circle cx="210" cy="232" r="9" fill="#12B8A6"/>
+                <circle cx="640" cy="122" r="9" fill="#7FD6CC"/>
+                <circle cx="1070" cy="40" r="11" fill="#F5A524"/>
+            </svg>
+
+
+            <div class="stop" style="left:19%;top:70%">
+                <b>Plan</b>
+                <small>
+                    SQL Joins Worksheet is due in 20 hours.
+                    It sits at the top of your priorities.
+                </small>
+            </div>
+
+            <div class="stop" style="left:58%;top:36%">
+                <b>Learn</b>
+                <small>
+                    Attendance 92%, three submissions in,
+                    feedback from your teacher on the last one.
+                </small>
+            </div>
+
+            <div class="stop" style="left:90%;top:4%;transform:translate(-80%,-4%)">
+                <b>Achieve</b>
+                <small>
+                    +15 points and the Early Bird badge
+                    for handing in a day ahead.
+                </small>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Different user roles section -->
+    <section class="lp-sec" id="roles">
+
+        <h2>Each role sees only what it needs</h2>
+
+        <div class="lp-roles">
+            <div class="picker" role="tablist">
+                <button class="on" data-r="student" role="tab">Students</button>
+                <button data-r="teacher" role="tab">Teachers</button>
+                <button data-r="admin" role="tab">Admins</button>
+            </div>
+            <div class="detail" id="detail" aria-live="polite"></div>
+        </div>
+    </section>
+
+
+    <!-- How CampusFlow works section -->
+    <section class="lp-sec" id="how">
+
+        <h2>From posted work to a reward, with nobody typing it twice</h2>
+
+        <div class="steps">
+            <div>
+                <b>Teacher posts</b>
+                <span>
+                    An assignment, deadline or exam is added once
+                    for the whole semester.
+                </span>
+            </div>
+            <div>
+                <b>Students see it</b>
+                <span>
+                    It lands on every dashboard, ranked by urgency,
+                    with reminders before it is due.
+                </span>
+            </div>
+            <div>
+                <b>Work is handed in</b>
+                <span>
+                    Files and answers are kept in a submission history,
+                    status updates itself.
+                </span>
+            </div>
+
+            <div>
+                <b>Effort is rewarded</b>
+                <span>
+                    On-time work earns points and badges.
+                    Rankings open after results are declared.
+                </span>
+            </div>
+
+        </div>
+
+
+        <!-- Reward badges -->
+        <div class="reward-strip">
+
+            <div>
+                <span>🚀</span>
+                <b>First Step</b>
+            </div>
+
+            <div>
+                <span>🐦</span>
+                <b>Early Bird</b>
+            </div>
+
+            <div>
+                <span>🎯</span>
+                <b>Hat-trick</b>
+            </div>
+
+            <div>
+                <span>🎓</span>
+                <b>Distinction</b>
+            </div>
+
+            <div>
+                <span>🏆</span>
+                <b>Subject Topper</b>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer section -->
+    <footer class="lp-foot">
+
+        <span>
+            © CampusFlow. Plan Smart. Learn Better. Achieve More.
+        </span>
+
+        <span>
+            <a href="/login.html?role=student">Student</a> ·
+            <a href="/login.html?role=teacher">Teacher</a> ·
+            <a href="/login.html?role=admin">Admin</a>
+        </span>
+
+    </footer>
+
+
+    <!-- JavaScript for changing role details -->
+    <script>
+
+        // Store information for each user role
+        const roles = {
+
+            student: {
+                t: "Your whole semester in one list",
+
+                l: [
+                    "Assignments, deadlines and exam timetable appear on their own",
+                    "Priorities sorted by how soon work is due",
+                    "Submit text or files, and keep every attempt in your history",
+                    "Attendance per subject with a warning below 75%",
+                    "Points, badges and subject leaderboards once results are out"
+                ],
+
+                a: "/login.html?role=student"
+            },
+
+
+            teacher: {
+                t: "Post once, track everyone",
+
+                l: [
+                    "Create assignments and set or change deadlines",
+                    "See who has submitted, who is late and who has not started",
+                    "Grade with marks and feedback, close an assignment when done",
+                    "Take attendance in a few taps",
+                    "Publish exam timetables, enter marks and declare results"
+                ],
+
+                a: "/login.html?role=teacher"
+            },
+
+
+            admin: {
+                t: "The full picture of the campus",
+
+                l: [
+                    "Create and manage student and teacher accounts",
+                    "Set up subjects and assign teachers",
+                    "Monitor assignments, submissions and attendance everywhere",
+                    "Academic performance by subject and by student",
+                    "An activity log of everything that happens"
+                ],
+
+                a: "/login.html?role=admin"
+            }
+
+        };
+
+
+        // Get the detail div from HTML
+        const d = document.getElementById("detail");
+
+
+        // Function to display information according to selected role
+        function show(r) {
+
+            const x = roles[r];
+
+            d.innerHTML =
+                "<h3 style='font-size:26px'>" + x.t + "</h3>" +
+                "<ul>" +
+                x.l.map(i => "<li>" + i + "</li>").join("") +
+                "</ul>" +
+                "<a class='btn sun' href='" + x.a + "'>Open the " + r + " login</a>";
+
+
+            // Add active class to the selected role button
+            document.querySelectorAll(".picker button").forEach(b => {
+
+                b.classList.toggle("on", b.dataset.r === r);
+
+            });
+
+        }
+
+
+        // Add click event to all role buttons
+        document.querySelectorAll(".picker button").forEach(b => {
+
+            b.onclick = () => show(b.dataset.r);
+
+        });
+
+
+        // Display student information when page first loads
+        show("student");
+
+    </script>
+
+</body>
+</html>
